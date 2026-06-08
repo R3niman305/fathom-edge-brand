@@ -1,0 +1,24 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Fathom Edge Labs depth gauge mark</title>
+  <desc id="desc">Standalone app icon mark with four uniform bathymetric depth-contour rings and a luminous center core.</desc>
+  <defs>
+    <filter id="core-glow" x="-120%" y="-120%" width="340%" height="340%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="24" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.078 0 0 0 0 0.878 0 0 0 0 0.784 0 0 0 0.92 0" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#060b12"/>
+  <g shape-rendering="geometricPrecision">
+    <ellipse cx="512" cy="512" rx="314" ry="236" stroke="#edf3ee" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.82"/>
+    <ellipse cx="512" cy="512" rx="236" ry="177" stroke="#edf3ee" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9"/>
+    <ellipse cx="512" cy="512" rx="158" ry="118" stroke="#edf3ee" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M459 588C475 572 549 572 565 588L649 816H375L459 588Z" fill="#060b12"/>
+    <ellipse cx="512" cy="512" rx="62" ry="47" stroke="#edf3ee" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none" filter="url(#core-glow)"/>
+    <ellipse cx="512" cy="512" rx="62" ry="47" stroke="#14e0c8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" filter="url(#core-glow)"/>
+  </g>
+</svg>

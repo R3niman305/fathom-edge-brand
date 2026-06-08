@@ -1,0 +1,42 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Fathom Edge Labs depth gauge lockup</title>
+  <desc id="desc">A modern flat vector lockup for Fathom Edge Labs with four uniform bathymetric depth-contour rings.</desc>
+  <defs>
+    <style>
+      .bg { fill: #060b12; }
+      .ring { stroke: #edf3ee; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+      .text {
+        fill: #edf3ee;
+        font-family: Inter, "Avenir Next", Avenir, "Helvetica Neue", Arial, sans-serif;
+        font-weight: 500;
+        letter-spacing: 7px;
+      }
+      .primary { font-size: 60px; }
+      .secondary { font-size: 41px; letter-spacing: 10px; }
+    </style>
+    <filter id="core-glow" x="-120%" y="-120%" width="340%" height="340%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.078 0 0 0 0 0.878 0 0 0 0 0.784 0 0 0 0.9 0" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="520" class="bg"/>
+
+  <g transform="translate(170 120)" shape-rendering="geometricPrecision">
+    <ellipse cx="150" cy="140" rx="128" ry="96" class="ring" fill="none" opacity="0.82"/>
+    <ellipse cx="150" cy="140" rx="96" ry="72" class="ring" fill="none" opacity="0.9"/>
+    <ellipse cx="150" cy="140" rx="64" ry="48" class="ring" fill="none"/>
+    <path d="M128 171C134 165 166 165 172 171L205 252H95L128 171Z" class="bg"/>
+    <ellipse cx="150" cy="140" rx="25" ry="19" stroke="#edf3ee" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" filter="url(#core-glow)"/>
+    <ellipse cx="150" cy="140" rx="25" ry="19" stroke="#14e0c8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" filter="url(#core-glow)"/>
+  </g>
+
+  <g transform="translate(520 168)">
+    <text x="0" y="0" class="text primary" dominant-baseline="hanging">FATHOM EDGE</text>
+    <text x="0" y="83" class="text secondary" dominant-baseline="hanging">LABS</text>
+  </g>
+</svg>
